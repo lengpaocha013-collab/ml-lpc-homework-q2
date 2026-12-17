@@ -98,24 +98,45 @@ logs/                                         # WorkBuddy 关键运行记录（�
 - 原始材料只由材料判断 agent 整理后写入 `materials/materials.md`，不另行保存原材料文件；每份材料保留编号与原文照录以便追溯。
 - 后续轮次的新材料由用户在该轮对话中提供，项目文件夹内不预置。
 
-## 6. 目录结构
+## 6. 提交材料归位清单与目录结构
+
+### 6.1 提交材料归位清单（核对用）
+
+| 提交要求 | 项目内位置 | 状态 |
+| --- | --- | --- |
+| 入口说明文件 | `README.md`（本文件；每次运行从读取它开始） | 已完成 |
+| 三份 agent 提示词 | `agents/01-材料判断.md`、`agents/02-宏观分析.md`、`agents/03-结果判断.md` | 已完成 |
+| 已保存材料 | `materials/materials.md`（索引表、A1—A4 与 B1 卡片、材料库更新记录） | 已完成 |
+| 第一轮材料与结果 | `materials/materials.md`（A1—A4）、`results/round1/draft.md`、`result.md`、`result.json` | 已完成 |
+| 第二轮材料与结果 | `materials/materials.md`（追加 B1）、`results/round2/draft.md`、`result.md`、`result.json` | 已完成 |
+| 更新前后对比 | `results/comparison_round1_round2.md` | 已完成（第二轮生成） |
+| 能体现三个 agent 依次执行的运行记录 | `logs/README.md`（索引）、`logs/2026-12-17-第一轮试运行记录.md`、`logs/2026-12-17-第二轮试运行记录.md`；前期编写记录 `logs/2026-12-17-提示词与入口说明编写.md` | 已完成 |
+| 个人设计说明与人工核对 | **`README.md` 第 7 节**（须本人独立撰写，AI 不得代写） | 待本人填写 |
+| 本人主要工作 | `README.md` 第 8 节（本人填写） | 待本人填写 |
+
+### 6.2 目录结构
 
 ```text
 ml-lpc-homework-q2/
-├── README.md                # 入口说明（本文件；每次运行从这里开始）
+├── README.md                # 入口说明（本文件；每次运行从这里开始；第 7、8 节待本人填写）
 ├── CODEBUDDY.md             # 项目规则文件
 ├── .gitignore
 ├── agents/                  # 三份 agent 提示词（按序调用）
 │   ├── 01-材料判断.md       # 第 1 步：材料判断 agent
 │   ├── 02-宏观分析.md       # 第 2 步：宏观分析 agent
 │   └── 03-结果判断.md       # 第 3 步：结果判断 agent
-├── materials/               # 整理后的材料库（materials.md，按编号追溯，追加不覆盖）
+├── materials/
+│   └── materials.md         # 追加式材料库（A1—A4、B1；按编号追溯）
 ├── results/
 │   ├── round1/              # 第一轮：draft.md / result.md / result.json
 │   ├── round2/              # 第二轮：draft.md / result.md / result.json（不覆盖第一轮）
 │   └── comparison_round1_round2.md  # 两轮判断对比表（第二轮生成）
 ├── notes/                   # plan.md / lessons.md
 └── logs/                    # WorkBuddy 关键运行记录
+    ├── README.md                                  # 运行记录索引
+    ├── 2026-12-17-提示词与入口说明编写.md
+    ├── 2026-12-17-第一轮试运行记录.md
+    └── 2026-12-17-第二轮试运行记录.md
 ```
 
 ## 7. 个人设计说明与人工核对
