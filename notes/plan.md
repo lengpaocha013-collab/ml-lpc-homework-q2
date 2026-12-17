@@ -14,6 +14,8 @@
 - [x] 第一轮试运行：仅输入 A 组材料，保存整理后材料与第一轮结果
   - 完成标准：仅用 A1—A4 按入口说明依次执行三个 agent；材料库与第一轮结果保存、方向与传导逻辑齐全且可追溯、无具体数值、以第一轮时点为基准
   - 证据：`materials/materials.md`、`results/round1/draft.md`、`results/round1/result.md`、`results/round1/result.json`、`logs/2026-12-17-第一轮试运行记录.md`（2026-12-17 完成，未涉及第二轮材料）
-- [ ] 第二轮试运行：同一对话追加新信息，保存第二轮结果并保留第一轮
+- [x] 第二轮试运行：同一对话追加新信息，保存第二轮结果并保留第一轮
+  - 完成标准：读取已保存材料与第一轮判断，三个 agent 依次重走；逐项说明保留/调整及理由；第二轮结果另存、第一轮文件未覆盖；可对比更新前后；两轮均以第一轮时点为基准
+  - 证据：`materials/materials.md`（追加 B1）、`results/round2/draft.md`、`results/round2/result.md`、`results/round2/result.json`、`results/comparison_round1_round2.md`、`logs/2026-12-17-第二轮试运行记录.md`（2026-12-17 完成，C1—C7 通过，round1 sha256 未变）
 - [ ] 填写“个人设计说明与人工核对”（本人独立撰写）
 - [ ] 整理 `logs/` 运行记录与 `notes/lessons.md`
