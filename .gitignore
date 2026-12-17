@@ -1,0 +1,7 @@
+# Python / 系统临时文件
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
